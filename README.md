@@ -5,9 +5,11 @@ CUSTOMIZE THIS FILE
 3. Move any technology between sections if you are still learning it or want to show a different focus.
 -->
 
+<img align="right" width="170" src="https://github.com/YOUR-USERNAME.png" alt="GitHub profile picture" />
+
 <div align="center">
 
-# 💻 Hi, I'm [YOUR NAME]
+# 💻 Hi, I'm [Seif Ragab]
 
 ### [Frontend Developer / Full-Stack Developer / Your programming focus]
 
@@ -34,6 +36,7 @@ CUSTOMIZE THIS FILE
 const developer = {
   frontend: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
   backend: ["Java", "Spring Boot"],
+  desktop: ["Java Swing", "JavaFX"],
   databases: ["Oracle", "PostgreSQL", "MySQL"],
   tools: ["Git", "GitHub", "Docker", "Kubernetes"],
 };
@@ -56,6 +59,10 @@ const developer = {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring_Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
+## 🖥️ Desktop development
+
+![Java Swing](https://img.shields.io/badge/Java_Swing-Desktop-ED8B00?style=flat-square)
+![JavaFX](https://img.shields.io/badge/JavaFX-Desktop-9B59B6?style=flat-square)
 ## 🗄️ Databases
 
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
@@ -86,4 +93,6 @@ const developer = {
 _Keep building. Keep learning. ✨_
 
 </div>
+
+
 
