@@ -6,7 +6,7 @@ CUSTOMIZE THIS FILE
 4. Copy snake.yml into .github/workflows/ in your profile repository to generate the contribution animation.
 -->
 
-
+<img align="left" width="170" src="./avatar-circle.png" alt="Seif Ragab profile picture" />
 <div align="center">
 
 # 💻 Hi, I'm Seif Ragab
