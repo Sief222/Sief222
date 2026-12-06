@@ -6,7 +6,7 @@ CUSTOMIZE THIS FILE
 4. Copy snake.yml into .github/workflows/ in your profile repository to generate the contribution animation.
 -->
 
-<img align="right" width="170" src="https://github.com/YOUR-USERNAME.png" alt="GitHub profile picture" />
+<img align="left" width="170" src="https://github.com/Sief222.png" alt="Seif Ragab profile picture" />
 
 <div align="center">
 
