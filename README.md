@@ -2,14 +2,14 @@
 CUSTOMIZE THIS FILE
 1. Create a PUBLIC GitHub repository with the exact same name as your GitHub username.
 2. Replace every [PLACEHOLDER] and YOUR-USERNAME with your own information.
-3. The skills row is an example. Change the icon IDs to match the languages and tools you use.
+3. Move any technology between sections if you are still learning it or want to show a different focus.
 -->
 
 <div align="center">
 
-# 💻 Hi, I'm [Seif Ragab]
+# 💻 Hi, I'm [YOUR NAME]
 
-### [Software Developer / Frontend Developer / Your programming focus]
+### [Frontend Developer / Full-Stack Developer / Your programming focus]
 
 [One short line about the kind of software you like to build.]
 
@@ -23,28 +23,51 @@ CUSTOMIZE THIS FILE
 
 ## 👨‍💻 About me
 
-- 🌱 Currently learning **[LANGUAGE, FRAMEWORK, OR TOPIC]**
+- 🌱 Currently learning **[WHAT YOU’RE STUDYING NOW]**
 - 🔭 Building **[PROJECT OR TYPE OF PROJECT]**
-- 🧠 Interested in **[AREAS OF PROGRAMMING YOU ENJOY]**
+- 🧠 Interested in **web development and building useful applications**
 - 🎯 Goal: **[A PROGRAMMING GOAL YOU’RE WORKING TOWARD]**
 
-## ⌨️ A little about how I code
+## ⌨️ My developer stack
 
 ```js
 const developer = {
-  name: "[YOUR NAME]",
-  focus: "[WEB / MOBILE / DATA / GAME DEVELOPMENT]",
-  learning: "[WHAT YOU’RE LEARNING]",
-  likes: ["solving problems", "building useful things"],
+  frontend: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
+  backend: ["Java", "Spring Boot"],
+  databases: ["Oracle", "PostgreSQL", "MySQL"],
+  tools: ["Git", "GitHub", "Docker", "Kubernetes"],
 };
 ```
 
-## 🧰 Languages & tools
+## 🎨 Frontend
 
-<!-- Example icons: replace html,css,js,python,git,vscode with your own IDs from skillicons.dev -->
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,vscode&perline=6" alt="Programming languages and tools" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+
+## ⚙️ Backend
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring_Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+
+## 🗄️ Databases
+
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+## 🧰 Tools & DevOps
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ## 🚀 Coding projects
 
