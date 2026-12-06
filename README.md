@@ -3,13 +3,14 @@ CUSTOMIZE THIS FILE
 1. Create a PUBLIC GitHub repository with the exact same name as your GitHub username.
 2. Replace every [PLACEHOLDER] and YOUR-USERNAME with your own information.
 3. Move any technology between sections if you are still learning it or want to show a different focus.
+4. Copy snake.yml into .github/workflows/ in your profile repository to generate the contribution animation.
 -->
 
 <img align="right" width="170" src="https://github.com/YOUR-USERNAME.png" alt="GitHub profile picture" />
 
 <div align="center">
 
-# 💻 Hi, I'm [Seif Ragab]
+# 💻 Hi, I'm [YOUR NAME]
 
 ### [Frontend Developer / Full-Stack Developer / Your programming focus]
 
@@ -88,11 +89,24 @@ const developer = {
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
 <div align="center">
 
 _Keep building. Keep learning. ✨_
 
 </div>
+
+
+
 
 
 
