@@ -10,7 +10,7 @@ CUSTOMIZE THIS FILE
 
 <div align="center">
 
-# 💻 Hi, I'm [YOUR NAME]
+# 💻 Hi, I'm Seif Ragab
 
 ### [Frontend Developer / Full-Stack Developer / Your programming focus]
 
@@ -93,9 +93,9 @@ const developer = {
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake.svg" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sief222/Sief222/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sief222/Sief222/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Sief222/Sief222/output/github-contribution-grid-snake.svg" />
 </picture>
 </div>
 
